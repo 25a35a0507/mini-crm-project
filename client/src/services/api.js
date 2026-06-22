@@ -4,8 +4,6 @@ const api = axios.create({
   baseURL: `${import.meta.env.VITE_API_URL}/api`,
 });
 
-export default api;
-
 api.interceptors.request.use((config) => {
   const stored = localStorage.getItem('crm_user');
   if (stored) {
